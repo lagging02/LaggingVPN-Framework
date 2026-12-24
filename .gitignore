@@ -1,0 +1,38 @@
+# Build outputs & bundled binaries (distribute via GitHub Releases / Installer)
+dist/
+desktop/build/bin/
+desktop/frontend/dist/
+desktop/frontend/node_modules/
+desktop/*.syso
+*.exe
+*.exe~
+*.dll
+*.apk
+*.aab
+
+# Local secrets & user tunnel configs
+.secrets/
+*.conf
+*.key
+*.pem
+nodes.json
+bundled_nodes.json
+desktop/bundled_nodes.json
+reality-client.json
+.env
+.env.*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Portfolio: do not commit credentials or runtime data
+*.pfx
+*.p12
+*.sqlite*
+*.log
+*.zip
+qrmomo.jpg
+*.dpapi.bak
